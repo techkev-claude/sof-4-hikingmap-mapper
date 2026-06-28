@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hiking Map Mapper</string>
+    <string name="camera_permission_required">Kamera-Berechtigung benötigt</string>
+    <string name="location_permission_required">Standort-Berechtigung benötigt</string>
+    <string name="overlay_mode">Overlay-Modus</string>
+    <string name="map_mode">Karten-Modus</string>
+    <string name="save_calibration">Kalibrierung speichern</string>
+    <string name="calibration_name_hint">Name der Kalibrierung</string>
+    <string name="anchor_point_hint">Tippe auf die Karte um den GPS-Punkt anzugeben</string>
+    <string name="outside_calibrated_area">Warnung: Du befindest dich außerhalb der kalibrierten Karte!</string>
+</resources>

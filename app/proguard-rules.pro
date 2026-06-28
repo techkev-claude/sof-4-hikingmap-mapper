@@ -1,0 +1,3 @@
+-keep class de.techkev.hikingmapmapper.data.model.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
