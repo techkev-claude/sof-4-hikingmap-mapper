@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Map pin icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20C43.5,20 35,28.5 35,39C35,52 54,88 54,88C54,88 73,52 73,39C73,28.5 64.5,20 54,20ZM54,47C49.6,47 46,43.4 46,39C46,34.6 49.6,31 54,31C58.4,31 62,34.6 62,39C62,43.4 58.4,47 54,47Z" />
+</vector>
